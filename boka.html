@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Boka rum på hotell afnds i Malmö. Välj datum, rumstyp och antal gäster.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>boka – hotell afnds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="grid.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <img id="logo" src="image/logo.webp" alt="hotell afnds logo">
+        <img id="hero" src="image/pool.webp" alt="poolområde på hotell afnds">
+    </header>
+
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html">välkommen</a>
+        <a href="boka.html" class="active">boka</a>
+        <a href="hitta.html">hitta</a>
+        <a href="kontakta.html">kontakta</a>
+        <button class="nav-toggle" aria-expanded="false">&#9776;</button>
+    </nav>
+
+    <main>
+        <section class="booking grid-two">
+            <article>
+                <h1>boka rum</h1>
+
+                <form class="form" action="tack.html" method="get">
+                    <label for="checkin">incheckning</label>
+                    <input type="date" id="checkin" name="checkin" required>
+
+                    <label for="checkout">utcheckning</label>
+                    <input type="date" id="checkout" name="checkout" required>
+
+                    <label for="adults">vuxna</label>
+                    <input type="number" id="adults" name="adults" min="1" max="6" required>
+
+                    <label for="children">barn</label>
+                    <input type="number" id="children" name="children" min="0" max="6">
+
+                    <label for="roomtype">rumstyp</label>
+                    <select id="roomtype" name="roomtype">
+                        <option value="standard">standardrum</option>
+                        <option value="deluxe">deluxerum</option>
+                        <option value="family">familjerum</option>
+                    </select>
+
+                    <label for="notes">övrigt</label>
+                    <textarea id="notes" name="notes" rows="4"></textarea>
+
+                    <button class="btn-primary" type="submit">boka nu</button>
+                </form>
+            </article>
+
+            <aside class="info-box">
+                <h2>information</h2>
+                <ul>
+                    <li>frukost ingår</li>
+                    <li>gratis wifi</li>
+                    <li>fri avbokning</li>
+                    <li>incheckning kl. 15.00</li>
+                    <li>utcheckning kl. 11.00</li>
+                </ul>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>hotell afnds | södra förstadsgatan 45 | 211 43 malmö | 012&#8209;12 34 56</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+body {
+    margin: 0;
+    display: grid;
+    grid-template-areas:
+        "header"
+        "nav"
+        "main"
+        "footer";
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+.site-header {
+    grid-area: header;
+}
+
+.main-nav {
+    grid-area: nav;
+}
+
+main {
+    grid-area: main;
+}
+
+.site-footer {
+    grid-area: footer;
+}
+
+@media (min-width: 768px) {
+    .grid-two {
+        display: grid;
+        grid-template-columns: 2fr 1.2fr;
+        gap: 2rem;
+        align-items: start;
+    }
+}

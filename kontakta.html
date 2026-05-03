@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Kontakta hotell afnds i Malmö. Skicka ett meddelande eller ring oss. Öppettider och kontaktuppgifter.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>kontakta – hotell afnds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="grid.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <img id="logo" src="image/logo.webp" alt="hotell afnds logo">
+        <img id="hero" src="image/pool.webp" alt="poolområde på hotell afnds">
+    </header>
+
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html">välkommen</a>
+        <a href="boka.html">boka</a>
+        <a href="hitta.html">hitta</a>
+        <a href="kontakta.html" class="active">kontakta</a>
+        <button class="nav-toggle" aria-expanded="false">&#9776;</button>
+    </nav>
+
+    <main>
+        <section class="contact grid-two">
+            <article>
+                <h1>kontakta oss</h1>
+
+                <form class="form" action="tack.html" method="get">
+                    <label for="name">namn</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">e-post</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">meddelande</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+
+                    <button class="btn-primary" type="submit">skicka</button>
+                </form>
+            </article>
+
+            <aside class="info-box">
+                <h2>öppettider</h2>
+                <p>mån&#8209;fre: 07.00&#8211;22.00</p>
+                <p>lör&#8209;sön: 08.00&#8211;18.00</p>
+
+                <h2>kontakt</h2>
+                <p>hotell afnds<br>
+                södra förstadsgatan 45<br>
+                211 43 malmö<br>
+                telefon: 012&#8209;12 34 56<br>
+                e-post: info@hotellafnds.se</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>hotell afnds | södra förstadsgatan 45 | 211 43 malmö | 012&#8209;12 34 56</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

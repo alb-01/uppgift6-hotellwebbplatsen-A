@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Hitta till hotell afnds i Malmö. Vägbeskrivning med bil, tåg och buss samt karta.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>hitta – hotell afnds</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="grid.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <img id="logo" src="image/logo.webp" alt="hotell afnds logo">
+        <img id="hero" src="image/pool.webp" alt="poolområde på hotell afnds">
+    </header>
+
+    <nav class="main-nav" id="main-nav">
+        <a href="index.html">välkommen</a>
+        <a href="boka.html">boka</a>
+        <a href="hitta.html" class="active">hitta</a>
+        <a href="kontakta.html">kontakta</a>
+        <button class="nav-toggle" aria-expanded="false">&#9776;</button>
+    </nav>
+
+    <main>
+        <section class="location grid-two">
+            <article>
+                <h1>hitta hit</h1>
+
+                <h2>med bil</h2>
+                <p>Kör E22 mot Malmö och ta avfart Södervärn. Följ skyltarna mot centrum. Hotellet ligger på Södra Förstadsgatan 45.</p>
+
+                <h2>med tåg eller buss</h2>
+                <p>Ta tåget till Triangeln och gå cirka fem minuter. Alternativt tar du bussen till hållplats Triangeln.</p>
+
+                <h2>parkering</h2>
+                <p>Allmän parkering finns i området. Parkeringshus vid Triangeln tar emot gäster dygnet runt.</p>
+            </article>
+
+            <aside class="map-wrapper">
+                <h2>karta</h2>
+                <div class="map-inner">
+                    <iframe
+                        title="karta till hotell afnds malmö"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12351.147193832846!2d12.991164977973264!3d55.59097108738264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4653a1ea149b8a53%3A0xa9f986e7ac3f731e!2sS%C3%B6dra%20F%C3%B6rstadsgatan%2045%2C%20211%2043%20Malm%C3%B6!5e0!3m2!1ssv!2sse!4v1708701761820!5m2!1ssv!2sse"
+                        loading="lazy"
+                        allowfullscreen
+                        referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>hotell afnds | södra förstadsgatan 45 | 211 43 malmö | 012&#8209;12 34 56</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
